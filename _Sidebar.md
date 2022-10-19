@@ -1,4 +1,4 @@
-<h1 a href='https://github.com/grass-study/CodingFactory_sunny/wiki'>💖 Home</h1>
+<h1><a href='https://github.com/grass-study/CodingFactory_sunny/wiki'>💖 Home</a></h1>
 <h1>✒ Studying</h1>
 <ul>
 <li>TLI</li>
